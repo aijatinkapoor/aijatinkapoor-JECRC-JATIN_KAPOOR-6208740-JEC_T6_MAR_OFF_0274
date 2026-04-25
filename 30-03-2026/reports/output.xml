@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.0 on win32)" generated="2026-03-30T15:57:55.619884" rpa="false" schemaversion="5">
+<suite id="s1" name="Task 3" source="C:\Users\muska\Desktop\SeleniumCap\30-03-2026\Task_3.robot">
+<test id="s1-t1" name="Amazon" line="21">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-30T15:57:55.876151" level="INFO">Opening browser 'chrome' to base url 'https://www.amazon.in/'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-30T15:57:55.875431" elapsed="2.448751"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-30T15:57:58.324780" elapsed="0.064090"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-30T15:57:59.399795" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-30T15:57:58.391470" elapsed="1.009606"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-30T15:57:59.403279" level="INFO">Clicking element 'xpath=//a[@href="/electronics/b/?ie=UTF8&amp;node=976419031&amp;ref_=nav_cs_electronics"]'.</msg>
+<arg>xpath=//a[@href="/electronics/b/?ie=UTF8&amp;node=976419031&amp;ref_=nav_cs_electronics"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-30T15:57:59.402574" elapsed="6.888130"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-30T15:58:08.293787" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-30T15:58:06.291415" elapsed="2.002760"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-30T15:58:08.296428" level="INFO">Clicking element 'xpath=//input[@id="apb-browse-refinements-checkbox_6"]/parent::label/parent::div'.</msg>
+<arg>xpath=//input[@id="apb-browse-refinements-checkbox_6"]/parent::label/parent::div</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-30T15:58:08.295435" elapsed="2.398797"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-30T15:58:13.696251" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-30T15:58:10.694711" elapsed="3.002082"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-03-30T15:58:13.780245" level="INFO">${prod_name} = Boat Bassheads 300C Wired Earphones,Type-C Jack, 10mm Drivers, Signature Sound, in-Line Microphone, Integrated Controls, Voice Assistant &amp; 120cm Cable (Active Black)</msg>
+<var>${prod_name}</var>
+<arg>//div[@data-component-id="24"]//h2/span</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-30T15:58:13.698316" elapsed="0.082085"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-30T15:58:13.781989" level="INFO">Clicking element 'xpath=//div[@data-component-id="24"]//img'.</msg>
+<arg>xpath=//div[@data-component-id="24"]//img</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-30T15:58:13.781328" elapsed="0.387707"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-30T15:58:16.172048" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-30T15:58:14.170516" elapsed="2.001696"/>
+</kw>
+<kw name="Switch Window" owner="SeleniumLibrary">
+<arg>NEW</arg>
+<doc>Switches to browser window matching ``locator``.</doc>
+<status status="PASS" start="2026-03-30T15:58:16.172649" elapsed="0.115947"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-03-30T15:58:17.068973" level="INFO">Current page contains text 'Boat Bassheads 300C Wired Earphones,Type-C Jack, 10mm Drivers, Signature Sound, in-Line Microphone, Integrated Controls, Voice Assistant &amp; 120cm Cable (Active Black)'.</msg>
+<arg>${prod_name}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-03-30T15:58:16.289045" elapsed="0.780081"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-03-30T15:58:17.164546" level="INFO">${actual_price} = ₹999</msg>
+<var>${actual_price}</var>
+<arg>xpath=(//div[@id="corePriceDisplay_desktop_feature_div"]//span[@aria-hidden="true"])[4]</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-30T15:58:17.069702" elapsed="0.094978"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-03-30T15:58:17.242271" level="INFO">${discounted_price} = ₹499</msg>
+<var>${discounted_price}</var>
+<arg>xpath=(//div[@id="corePriceDisplay_desktop_feature_div"]//span[@aria-hidden="true"])[2]</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-30T15:58:17.165705" elapsed="0.076791"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-03-30T15:58:17.452277" level="INFO">${percent} = -50%</msg>
+<var>${percent}</var>
+<arg>xpath=(//div[@id="corePriceDisplay_desktop_feature_div"]//span[@aria-hidden="true"])[1]</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-30T15:58:17.243621" elapsed="0.208726"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Actual Price:${actual_price}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-30T15:58:17.459715" elapsed="0.001157"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Discounted Price:${discounted_price}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-30T15:58:17.462687" elapsed="0.001794"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Percentage:${percent}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-30T15:58:17.538895" elapsed="0.043537"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>id=add-to-cart-button</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-03-30T15:58:17.589904" elapsed="0.547301"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-30T15:58:19.138663" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-30T15:58:18.137683" elapsed="1.001185"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-30T15:58:19.139770" level="INFO">Clicking element 'id=add-to-cart-button'.</msg>
+<arg>id=add-to-cart-button</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-30T15:58:19.139353" elapsed="2.259692"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-30T15:58:22.401514" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-30T15:58:21.400049" elapsed="1.001757"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-30T15:58:22.403708" level="INFO">Clicking element 'id=nav-cart'.</msg>
+<arg>id=nav-cart</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-30T15:58:22.403143" elapsed="2.113167"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-30T15:58:25.521410" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-30T15:58:24.518043" elapsed="1.003619"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-03-30T15:58:25.560071" level="INFO">Current page contains text 'Boat Bassheads 300C Wired Earphones,Type-C Jack, 10mm Drivers, Signature Sound, in-Line Microphone, Integrated Controls, Voice Assistant &amp; 120cm Cable (Active Black)'.</msg>
+<arg>${prod_name}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-03-30T15:58:25.522645" elapsed="0.037835"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-30T15:58:25.562216" elapsed="2.614662"/>
+</kw>
+<status status="PASS" start="2026-03-30T15:57:55.874419" elapsed="32.304059"/>
+</test>
+<status status="PASS" start="2026-03-30T15:57:55.621292" elapsed="32.559081"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Task 3" id="s1" pass="1" fail="0" skip="0">Task 3</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

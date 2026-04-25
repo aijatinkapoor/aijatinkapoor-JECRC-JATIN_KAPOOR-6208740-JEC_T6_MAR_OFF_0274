@@ -1,0 +1,13 @@
+1774675492279	geckodriver	INFO	Listening on 127.0.0.1:51887
+1774675495455	mozrunner::runner	INFO	Running command: "C:\\Users\\muska\\.cache\\selenium\\firefox\\win64\\149.0\\firefox.exe" "--marionette" "--remote-debugging- ... 8" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\muska\\AppData\\Local\\Temp\\rust_mozprofileCXljYt"
+Dynamically enable window occlusion 0
+1774675496111	Marionette	INFO	Marionette enabled
+1774675496312	Marionette	INFO	Listening on port 49675
+WebDriver BiDi listening on ws://127.0.0.1:51888
+Read port: 49675
+1774675496543	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+1774675524350	Marionette	INFO	Stopped listening on port 49675
+JavaScript error: resource://gre/modules/PrivateBrowsingUtils.sys.mjs, line 19: TypeError: can't access property "isChromeWindow", aWindow is null
+Dynamically enable window occlusion 1
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
